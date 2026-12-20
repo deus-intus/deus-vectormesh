@@ -101,3 +101,15 @@ Licensed under the permissive [MIT License](./LICENSE). Copyright © Deus Intus 
 - **Corporate Registration:** Deus Intus Ltd is a company registered in England and Wales (Company No. `17209569`), Registered Office: `66 Paul Street, London, EC2A 4NA, United Kingdom`.
 - **Statutory IP Architecture:** Software primitives synthesized by Deus Intus combine 20-year statutory public-domain algorithmic cores with modern permissive runtimes into zero-dependency, model-agnostic, sovereign software modules.
 - **Support & Inquiries:** Official support at [`support@deusintus.com`](mailto:support@deusintus.com).
+
+
+---
+
+## Support Sovereign AI (Buy Me a Drink)
+
+All core developer utilities in this suite are free and MIT-licensed so anyone can run local-first, private AI without monthly SaaS rent.
+
+- **Buy Me a Drink / Support Open-Source:** [Support via Deus Pay (`deusintus.co.uk/pay`)](https://deusintus.co.uk/pay?sku=buy-me-a-drink)
+- **Read the UK Sovereign AI Guide:** [deusintus.co.uk/blog/sovereign-ai-uk-guide](https://deusintus.co.uk/blog/sovereign-ai-uk-guide)
+- **Explore Sovereign Culture & Unite:** [deusintus.com](https://deusintus.com)
+- **Founding Early Adopters & Turnkey Business Packs:** [deusintus.co.uk/private-access](https://deusintus.co.uk/private-access)
